@@ -1,28 +1,22 @@
 # Modal Parallel Inference API
 
-Submit JSON with prompts, get parallel inference across multiple models with auto-scaling.
+Submit JSON with prompts, get parallel inference across 3 models with configurable GPU limits.
 
-## Architecture
+## Configuration
 
+Edit `modal_app.py` lines 14-18:
+
+```python
+GPU_CONFIG = {
+    "type": "T4",                    # GPU: "T4", "A10G", "A100-40GB"
+    "max_containers_per_model": 1,   # Max containers per model
+    "idle_timeout": 600              # Keep warm 10 min
+}
+
+SUPPORTED_MODELS = ["llama3.2", "phi3", "mistral"]
 ```
-JSON → Parse by Model → Model-Specific Queues → Parallel GPU Workers → Results
-         ↓
-    [llama3.2, phi3, mistral]
-         ↓
-    Queue per Model
-         ↓
-    GPU Container per Model (max 4 each)
-         ↓
-    Results returned as completed
-```
 
-## Features
-
-✅ **Model-Specific Queues** - Separate queue per model  
-✅ **Parallel Processing** - All models run simultaneously  
-✅ **Auto-Scaling** - Up to 4 containers per model  
-✅ **Streaming Results** - Get results as they complete  
-✅ **GPU Limits** - Max 4 containers per model type  
+**Default: 1 container per model = 3 total GPU containers**
 
 ## Setup
 
@@ -40,43 +34,28 @@ Update `client.py` line 6 with your URL.
 
 ## JSON Format
 
+**Correct format (wrapped in "prompts" key):**
+
 ```json
-[
-  {
-    "prompt": "What is AI?",
-    "model": "llama3.2"
-  },
-  {
-    "prompt": "Explain quantum computing",
-    "model": "phi3"
-  },
-  {
-    "prompt": "Write code for sorting",
-    "model": "mistral"
-  }
-]
+{
+  "prompts": [
+    {"prompt": "What is AI?", "model": "llama3.2"},
+    {"prompt": "Explain quantum computing", "model": "phi3"},
+    {"prompt": "Write a haiku", "model": "mistral"}
+  ]
+}
 ```
 
-## Supported Models
+**Note:** JSON must have `"prompts"` wrapper, not just an array.
 
-- `llama3.2` - Meta Llama 3.2 (T4 GPU, max 4 containers)
-- `phi3` - Microsoft Phi-3 (T4 GPU, max 4 containers)
-- `mistral` - Mistral 7B (T4 GPU, max 4 containers)
-
-## Usage
-
-### 1. Create Sample Data
+## Quick Test (10 Prompts)
 
 ```bash
-python create_sample.py
-```
+# Create sample
+python create_sample_10.py
 
-Creates `sample_1000.json` with 1000 prompts (334 llama, 333 phi, 333 mistral).
-
-### 2. Submit Job
-
-```bash
-python client.py sample_1000.json results.json
+# Run
+python client.py sample_10.json results.json
 ```
 
 **Output:**
@@ -85,15 +64,15 @@ python client.py sample_1000.json results.json
 Modal Inference API Client
 ============================================================
 
-[1/3] Submitting: sample_1000.json
-✓ Job submitted: 12345-abcd-...
-  Total prompts: {'llama3.2': 334, 'phi3': 333, 'mistral': 333}
+[1/3] Submitting: sample_10.json
+✓ Job submitted: abc-123-def
+  Total prompts: {'llama3.2': 4, 'phi3': 3, 'mistral': 3}
 
 [2/3] Waiting for results...
-Status: processing | Completed: 0/1000
-Status: partial | Completed: 247/1000
-Status: partial | Completed: 658/1000
-Status: completed | Completed: 1000/1000
+Status: processing | Completed: 0/10
+Status: partial | Completed: 3/10
+Status: partial | Completed: 7/10
+Status: completed | Completed: 10/10
 
 [3/3] Saving results: results.json
 
@@ -106,59 +85,45 @@ Status: completed | Completed: 1000/1000
 
 ### POST /submit
 
-Submit prompts for inference.
-
 ```bash
 curl -X POST $API_URL/submit \
   -H "Content-Type: application/json" \
-  -d @sample_1000.json
-```
-
-**Request:**
-```json
-{
-  "prompts": [
-    {"prompt": "text", "model": "llama3.2"},
-    {"prompt": "text", "model": "phi3"}
-  ]
-}
+  -d @sample_10.json
 ```
 
 **Response:**
 ```json
 {
-  "job_id": "uuid",
+  "job_id": "abc-123-def",
   "status": "processing",
   "queued": {
-    "llama3.2": 334,
-    "phi3": 333,
-    "mistral": 333
+    "llama3.2": 4,
+    "phi3": 3,
+    "mistral": 3
   },
-  "message": "Processing 1000 prompts across 3 models"
+  "message": "Processing 10 prompts across 3 models"
 }
 ```
 
 ### GET /results/{job_id}
 
-Get results (returns completed prompts, call repeatedly for updates).
-
 ```bash
-curl $API_URL/results/{job_id}
+curl $API_URL/results/abc-123-def
 ```
 
 **Response:**
 ```json
 {
-  "job_id": "uuid",
-  "status": "partial",
-  "total_prompts": 1000,
-  "completed_prompts": 247,
+  "job_id": "abc-123-def",
+  "status": "completed",
+  "total_prompts": 10,
+  "completed_prompts": 10,
   "results": [
     {
-      "prompt_id": "uuid_llama3.2_0",
+      "prompt_id": "abc-123-def_llama3.2_0",
       "prompt": "What is AI?",
       "model": "llama3.2",
-      "output": "Artificial intelligence is...",
+      "output": "Artificial intelligence...",
       "status": "completed",
       "timestamp": "2024-11-18T12:00:00"
     }
@@ -166,133 +131,132 @@ curl $API_URL/results/{job_id}
 }
 ```
 
-**Status Values:**
-- `processing` - No results yet
-- `partial` - Some results available
-- `completed` - All prompts processed
+### GET /
 
-### GET /models
-
-List supported models.
+View configuration:
 
 ```bash
-curl $API_URL/models
+curl $API_URL/
+```
+
+**Response:**
+```json
+{
+  "service": "Prompt Inference API",
+  "gpu_config": {
+    "type": "T4",
+    "max_containers_per_model": 1,
+    "idle_timeout": 600
+  },
+  "supported_models": ["llama3.2", "phi3", "mistral"]
+}
 ```
 
 ## How It Works
 
-### 1. Submit Phase
+### With 10 Prompts Split 4/3/3
 
-```python
-# Parse JSON and group by model
-llama_prompts = [p for p in prompts if p['model'] == 'llama3.2']
-phi_prompts = [p for p in prompts if p['model'] == 'phi3']
-mistral_prompts = [p for p in prompts if p['model'] == 'mistral']
-
-# Add to model-specific queues
-llama_queue.put(llama_prompts)
-phi_queue.put(phi_prompts)
-mistral_queue.put(mistral_prompts)
-
-# Spawn workers for each model (parallel)
-process_llama_queue.spawn(job_id)
-process_phi_queue.spawn(job_id)
-process_mistral_queue.spawn(job_id)
+```
+Sample JSON (10 prompts)
+    ↓
+Parse by model
+    ↓
+llama3.2: 4 prompts → llama_queue → LlamaService (1 container)
+phi3: 3 prompts     → phi_queue   → PhiService (1 container)
+mistral: 3 prompts  → mistral_queue → MistralService (1 container)
+    ↓
+All 3 models process in parallel
+    ↓
+Results saved as completed
 ```
 
-### 2. Processing Phase
+**Timeline (max_containers_per_model=1):**
+- 3 GPU containers spawn (1 per model)
+- All 3 models run simultaneously
+- llama processes 4 prompts sequentially
+- phi processes 3 prompts sequentially
+- mistral processes 3 prompts sequentially
+- Total time ≈ max(4,3,3) × 3 sec = ~12 seconds
 
-Each model has:
-- **Dedicated Queue** - Only prompts for that model
-- **Dedicated Service** - Ollama container with model loaded
-- **GPU Limit** - Max 4 containers per model
-- **Parallel Execution** - All models run simultaneously
+**Scale Up (max_containers_per_model=2):**
+- 6 GPU containers total (2 per model)
+- llama: 2 containers handle 2 prompts each
+- phi: 2 containers handle 1.5 prompts each
+- mistral: 2 containers handle 1.5 prompts each
+- Total time ≈ 6 seconds (2× faster)
 
-Example with 1000 prompts (334 llama, 333 phi, 333 mistral):
-- 3 queues active simultaneously
-- Up to 12 GPU containers total (4×3 models)
-- All models process in parallel
-- Results saved as completed
+## Configuration Examples
 
-### 3. Results Phase
-
+### Testing (1 container per model)
 ```python
-# Results saved per model
-/results/{job_id}_llama3.2_results.json
-/results/{job_id}_phi3_results.json
-/results/{job_id}_mistral_results.json
-
-# API merges all results
-GET /results/{job_id}  # Returns all completed
-```
-
-## Configuration
-
-Edit `modal_app.py` lines 12-16:
-
-```python
-SUPPORTED_MODELS = {
-    "llama3.2": {"gpu": "T4", "max_containers": 4},
-    "phi3": {"gpu": "T4", "max_containers": 4},
-    "mistral": {"gpu": "T4", "max_containers": 4}
+GPU_CONFIG = {
+    "type": "T4",
+    "max_containers_per_model": 1,
+    "idle_timeout": 600
 }
 ```
+- Total: 3 GPU containers
+- Cost: ~$1.80/hour max
 
-**Add New Model:**
-
+### Production (4 containers per model)
 ```python
-# 1. Add to config
-SUPPORTED_MODELS["qwen2.5"] = {"gpu": "T4", "max_containers": 4}
+GPU_CONFIG = {
+    "type": "T4",
+    "max_containers_per_model": 4,
+    "idle_timeout": 600
+}
+```
+- Total: 12 GPU containers
+- Cost: ~$7.20/hour max
 
-# 2. Create service class
-@app.cls(gpu="T4", concurrency_limit=4)
-class QwenService:
-    @modal.enter()
-    def start(self):
-        # Start Ollama, pull model
-        pass
-    
-    @modal.method()
-    def infer(self, prompt: str) -> str:
-        # Run inference
-        pass
+### Large Models (A10G)
+```python
+GPU_CONFIG = {
+    "type": "A10G",
+    "max_containers_per_model": 2,
+    "idle_timeout": 600
+}
+```
+- Total: 6 A10G containers
+- Better for 13B+ models
 
-# 3. Add queue
-qwen_queue = modal.Queue.from_name("qwen-queue", create_if_missing=True)
-MODEL_QUEUES["qwen2.5"] = qwen_queue
+### CPU Only (No GPU Cost)
+```python
+GPU_CONFIG = {
+    "type": None,
+    "max_containers_per_model": 5,
+    "idle_timeout": 300
+}
+```
+- No GPU cost
+- Slower inference
 
-# 4. Add worker function
-@app.function()
-def process_qwen_queue(job_id: str):
-    service = QwenService()
-    _process_model_queue(job_id, "qwen2.5", qwen_queue, service)
+## Large Scale Test (1000 Prompts)
+
+```bash
+# Create 1000 prompts
+python create_sample.py
+
+# Run (334 llama, 333 phi, 333 mistral)
+python client.py sample_1000.json results.json
 ```
 
-## Performance
+**With max_containers_per_model=1:**
+- Time: ~16-17 minutes
+- Cost: ~$0.90
 
-**Example: 1000 prompts (334/333/333 split)**
+**With max_containers_per_model=4:**
+- Time: ~4-5 minutes
+- Cost: ~$1.20
 
-With 4 containers per model:
-- Total GPU containers: 12 (4 llama + 4 phi + 4 mistral)
-- Inference time: ~3 sec/prompt
-- Parallel capacity: 12 containers
-- Estimated time: (334/4) × 3 = ~250 seconds = 4 minutes
+## Files
 
-**Scaling:**
-- Increase `max_containers` for faster processing
-- Decrease for cost control
-- Models scale independently
-
-## Cost Estimate
-
-**GPU Costs (T4):**
-- $0.60/hour per container
-- Max 12 containers (4 per model)
-- Max rate: $7.20/hour
-
-**Example Job (1000 prompts, 4 min):**
-- Duration: 4 minutes = 0.067 hours
-- Cost: 12 × $0.60 × 0.067 = ~$0.48
+- `modal_app.py` - Main Modal app (configure here)
+- `client.py` - API client
+- `create_sample_10.py` - Generate 10 test prompts
+- `create_sample.py` - Generate 1000 test prompts
+- `sample_10.json` - 10 prompts (4/3/3 split)
+- `sample_1000.json` - 1000 prompts (334/333/333 split)
 
 ## Monitoring
 
@@ -300,75 +264,53 @@ With 4 containers per model:
 # View logs
 modal app logs prompt-inference-api
 
-# Check containers
+# Check active containers
 modal container list
 
-# App stats
-modal app stats prompt-inference-api
-```
-
-## Files
-
-- `modal_app.py` - Main Modal application
-- `client.py` - Python API client
-- `create_sample.py` - Generate test JSON
-- `sample_1000.json` - 1000 test prompts
-
-## Example Output
-
-`results.json`:
-```json
-{
-  "job_id": "12345-abcd",
-  "status": "completed",
-  "total_prompts": 1000,
-  "completed_prompts": 1000,
-  "results": [
-    {
-      "prompt_id": "12345_llama3.2_0",
-      "prompt": "What is AI?",
-      "model": "llama3.2",
-      "output": "Artificial intelligence refers to...",
-      "status": "completed",
-      "timestamp": "2024-11-18T12:00:00.123Z"
-    }
-  ]
-}
+# Stop app
+modal app stop prompt-inference-api
 ```
 
 ## Troubleshooting
 
-### Model Not Found
+### Job ID not returned
 
-Ensure model name exact:
-- `llama3.2` ✓
-- `llama-3.2` ✗
+Check `/submit` response - `job_id` is in JSON response:
+```json
+{"job_id": "abc-123", "status": "processing", ...}
+```
 
-### Slow Processing
+### Slow with 1 container
 
-Increase containers:
+Increase `max_containers_per_model`:
 ```python
-"max_containers": 8  # More parallel processing
+"max_containers_per_model": 4  # 4× faster
 ```
 
 ### GPU OOM
 
-Use smaller model or bigger GPU:
+Use smaller models or bigger GPU:
 ```python
-"gpu": "A10G"  # More memory
+"type": "A10G"  # More memory
 ```
 
-## Advanced: Direct Queue Access
+Or use quantized models:
+- `llama3.2:1b` instead of `llama3.2`
+- `phi3:mini` instead of `phi3`
 
-```python
-import modal
+## Cost Control
 
-app = modal.App.lookup("prompt-inference-api")
-llama_queue = modal.Queue.from_name("llama-queue")
+**Per Container Costs:**
+- T4: $0.60/hour
+- A10G: $1.10/hour
+- A100-40GB: $3.00/hour
 
-# Add to queue directly
-llama_queue.put(("job_id", "prompt_id", "prompt text"))
+**With max_containers_per_model=1:**
+- Max: 3 containers
+- Max rate: 3 × $0.60 = $1.80/hour
+- Idle timeout stops after 10min
 
-# Check queue length
-print(llama_queue.len())
-```
+**Reduce Costs:**
+1. Keep `max_containers_per_model=1` for testing
+2. Lower `idle_timeout` (stops sooner)
+3. Use CPU: `"type": None`
