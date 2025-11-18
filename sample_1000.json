@@ -1,0 +1,4002 @@
+[
+  {
+    "prompt": "What is artificial intelligence? (query #1)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #2)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #3)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #4)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #5)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #6)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #7)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #8)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #9)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #10)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #11)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #12)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #13)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #14)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #15)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #16)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #17)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #18)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #19)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #20)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #21)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #22)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #23)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #24)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #25)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #26)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #27)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #28)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #29)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #30)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #31)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #32)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #33)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #34)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #35)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #36)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #37)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #38)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #39)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #40)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #41)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #42)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #43)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #44)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #45)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #46)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #47)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #48)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #49)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #50)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #51)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #52)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #53)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #54)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #55)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #56)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #57)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #58)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #59)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #60)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #61)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #62)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #63)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #64)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #65)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #66)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #67)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #68)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #69)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #70)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #71)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #72)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #73)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #74)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #75)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #76)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #77)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #78)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #79)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #80)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #81)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #82)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #83)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #84)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #85)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #86)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #87)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #88)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #89)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #90)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #91)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #92)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #93)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #94)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #95)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #96)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #97)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #98)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #99)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #100)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #101)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #102)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #103)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #104)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #105)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #106)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #107)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #108)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #109)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #110)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #111)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #112)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #113)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #114)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #115)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #116)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #117)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #118)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #119)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #120)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #121)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #122)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #123)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #124)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #125)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #126)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #127)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #128)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #129)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #130)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #131)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #132)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #133)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #134)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #135)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #136)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #137)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #138)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #139)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #140)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #141)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #142)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #143)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #144)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #145)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #146)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #147)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #148)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #149)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #150)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #151)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #152)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #153)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #154)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #155)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #156)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #157)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #158)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #159)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #160)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #161)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #162)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #163)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #164)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #165)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #166)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #167)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #168)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #169)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #170)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #171)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #172)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #173)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #174)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #175)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #176)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #177)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #178)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #179)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #180)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #181)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #182)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #183)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #184)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #185)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #186)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #187)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #188)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #189)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #190)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #191)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #192)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #193)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #194)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #195)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #196)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #197)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #198)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #199)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #200)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #201)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #202)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #203)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #204)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #205)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #206)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #207)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #208)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #209)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #210)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #211)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #212)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #213)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #214)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #215)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #216)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #217)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #218)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #219)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #220)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #221)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #222)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #223)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #224)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #225)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #226)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #227)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #228)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #229)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #230)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #231)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #232)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #233)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #234)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #235)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #236)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #237)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #238)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #239)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #240)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #241)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #242)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #243)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #244)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #245)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #246)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #247)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #248)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #249)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #250)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #251)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #252)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #253)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #254)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #255)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #256)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #257)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #258)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #259)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #260)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #261)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #262)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #263)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #264)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #265)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #266)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #267)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #268)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #269)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #270)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #271)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #272)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #273)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #274)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #275)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #276)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #277)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #278)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #279)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #280)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #281)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #282)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #283)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #284)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #285)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #286)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #287)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #288)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #289)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #290)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #291)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #292)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #293)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #294)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #295)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #296)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #297)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #298)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #299)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #300)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #301)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #302)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #303)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #304)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #305)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #306)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #307)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #308)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #309)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #310)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #311)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #312)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #313)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #314)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #315)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #316)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #317)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #318)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #319)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #320)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #321)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #322)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #323)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #324)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #325)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #326)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #327)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #328)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #329)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #330)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #331)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #332)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #333)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #334)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #335)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #336)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #337)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #338)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #339)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #340)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #341)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #342)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #343)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #344)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #345)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #346)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #347)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #348)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #349)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #350)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #351)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #352)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #353)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #354)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #355)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #356)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #357)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #358)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #359)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #360)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #361)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #362)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #363)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #364)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #365)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #366)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #367)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #368)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #369)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #370)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #371)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #372)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #373)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #374)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #375)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #376)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #377)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #378)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #379)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #380)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #381)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #382)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #383)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #384)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #385)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #386)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #387)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #388)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #389)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #390)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #391)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #392)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #393)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #394)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #395)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #396)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #397)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #398)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #399)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #400)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #401)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #402)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #403)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #404)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #405)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #406)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #407)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #408)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #409)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #410)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #411)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #412)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #413)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #414)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #415)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #416)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #417)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #418)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #419)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #420)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #421)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #422)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #423)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #424)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #425)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #426)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #427)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #428)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #429)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #430)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #431)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #432)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #433)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #434)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #435)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #436)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #437)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #438)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #439)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #440)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #441)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #442)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #443)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #444)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #445)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #446)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #447)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #448)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #449)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #450)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #451)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #452)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #453)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #454)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #455)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #456)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #457)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #458)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #459)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #460)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #461)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #462)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #463)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #464)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #465)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #466)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #467)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #468)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #469)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #470)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #471)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #472)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #473)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #474)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #475)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #476)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #477)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #478)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #479)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #480)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #481)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #482)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #483)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #484)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #485)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #486)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #487)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #488)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #489)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #490)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #491)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #492)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #493)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #494)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #495)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #496)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #497)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #498)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #499)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #500)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #501)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #502)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #503)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #504)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #505)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #506)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #507)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #508)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #509)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #510)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #511)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #512)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #513)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #514)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #515)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #516)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #517)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #518)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #519)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #520)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #521)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #522)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #523)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #524)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #525)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #526)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #527)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #528)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #529)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #530)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #531)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #532)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #533)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #534)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #535)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #536)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #537)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #538)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #539)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #540)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #541)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #542)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #543)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #544)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #545)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #546)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #547)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #548)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #549)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #550)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #551)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #552)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #553)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #554)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #555)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #556)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #557)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #558)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #559)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #560)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #561)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #562)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #563)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #564)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #565)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #566)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #567)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #568)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #569)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #570)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #571)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #572)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #573)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #574)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #575)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #576)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #577)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #578)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #579)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #580)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #581)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #582)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #583)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #584)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #585)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #586)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #587)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #588)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #589)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #590)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #591)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #592)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #593)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #594)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #595)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #596)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #597)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #598)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #599)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #600)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #601)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #602)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #603)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #604)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #605)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #606)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #607)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #608)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #609)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #610)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #611)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #612)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #613)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #614)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #615)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #616)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #617)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #618)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #619)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #620)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #621)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #622)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #623)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #624)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #625)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #626)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #627)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #628)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #629)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #630)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #631)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #632)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #633)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #634)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #635)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #636)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #637)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #638)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #639)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #640)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #641)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #642)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #643)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #644)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #645)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #646)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #647)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #648)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #649)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #650)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #651)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #652)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #653)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #654)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #655)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #656)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #657)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #658)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #659)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #660)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #661)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #662)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #663)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #664)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #665)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #666)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #667)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #668)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #669)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #670)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #671)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #672)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #673)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #674)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #675)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #676)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #677)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #678)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #679)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #680)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #681)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #682)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #683)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #684)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #685)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #686)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #687)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #688)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #689)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #690)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #691)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #692)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #693)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #694)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #695)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #696)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #697)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #698)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #699)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #700)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #701)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #702)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #703)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #704)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #705)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #706)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #707)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #708)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #709)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #710)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #711)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #712)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #713)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #714)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #715)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #716)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #717)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #718)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #719)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #720)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #721)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #722)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #723)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #724)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #725)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #726)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #727)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #728)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #729)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #730)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #731)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #732)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #733)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #734)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #735)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #736)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #737)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #738)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #739)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #740)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #741)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #742)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #743)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #744)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #745)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #746)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #747)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #748)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #749)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #750)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #751)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #752)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #753)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #754)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #755)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #756)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #757)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #758)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #759)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #760)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #761)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #762)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #763)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #764)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #765)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #766)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #767)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #768)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #769)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #770)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #771)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #772)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #773)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #774)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #775)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #776)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #777)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #778)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #779)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #780)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #781)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #782)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #783)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #784)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #785)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #786)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #787)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #788)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #789)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #790)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #791)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #792)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #793)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #794)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #795)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #796)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #797)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #798)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #799)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #800)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #801)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #802)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #803)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #804)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #805)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #806)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #807)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #808)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #809)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #810)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #811)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #812)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #813)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #814)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #815)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #816)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #817)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #818)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #819)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #820)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #821)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #822)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #823)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #824)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #825)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #826)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #827)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #828)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #829)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #830)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #831)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #832)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #833)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #834)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #835)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #836)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #837)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #838)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #839)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #840)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #841)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #842)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #843)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #844)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #845)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #846)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #847)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #848)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #849)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #850)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #851)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #852)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #853)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #854)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #855)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #856)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #857)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #858)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #859)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #860)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #861)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #862)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #863)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #864)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #865)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #866)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #867)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #868)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #869)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #870)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #871)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #872)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #873)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #874)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #875)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #876)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #877)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #878)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #879)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #880)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #881)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #882)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #883)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #884)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #885)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #886)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #887)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #888)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #889)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #890)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #891)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #892)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #893)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #894)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #895)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #896)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #897)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #898)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #899)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #900)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #901)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #902)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #903)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #904)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #905)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #906)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #907)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #908)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #909)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #910)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #911)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #912)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #913)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #914)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #915)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #916)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #917)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #918)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #919)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #920)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #921)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #922)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #923)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #924)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #925)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #926)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #927)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #928)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #929)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #930)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #931)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #932)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #933)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #934)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #935)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #936)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #937)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #938)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #939)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #940)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #941)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain quantum computing (query #942)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #943)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is machine learning? (query #944)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain neural networks (query #945)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is deep learning? (query #946)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #947)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cloud computing? (query #948)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain edge computing (query #949)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is IoT? (query #950)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe 5G technology (query #951)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #952)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain data science (query #953)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is big data? (query #954)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe virtual reality (query #955)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is augmented reality? (query #956)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain robotics (query #957)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is automation? (query #958)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe DevOps (query #959)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #960)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #961)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain quantum computing (query #962)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #963)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is machine learning? (query #964)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain neural networks (query #965)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is deep learning? (query #966)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #967)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cloud computing? (query #968)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain edge computing (query #969)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is IoT? (query #970)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe 5G technology (query #971)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #972)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain data science (query #973)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is big data? (query #974)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe virtual reality (query #975)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is augmented reality? (query #976)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain robotics (query #977)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is automation? (query #978)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe DevOps (query #979)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #980)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is artificial intelligence? (query #981)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain quantum computing (query #982)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Write a haiku about technology (query #983)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is machine learning? (query #984)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain neural networks (query #985)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is deep learning? (query #986)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe blockchain technology (query #987)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is cloud computing? (query #988)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Explain edge computing (query #989)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is IoT? (query #990)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Describe 5G technology (query #991)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is cybersecurity? (query #992)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Explain data science (query #993)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is big data? (query #994)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "Describe virtual reality (query #995)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "What is augmented reality? (query #996)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "Explain robotics (query #997)",
+    "model": "llama3.2"
+  },
+  {
+    "prompt": "What is automation? (query #998)",
+    "model": "phi3"
+  },
+  {
+    "prompt": "Describe DevOps (query #999)",
+    "model": "mistral"
+  },
+  {
+    "prompt": "What is microservices architecture? (query #1000)",
+    "model": "llama3.2"
+  }
+]

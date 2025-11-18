@@ -1,0 +1,44 @@
+{
+  "prompts": [
+    {
+      "prompt": "What is artificial intelligence?",
+      "model": "llama3.2"
+    },
+    {
+      "prompt": "Explain machine learning in simple terms",
+      "model": "llama3.2"
+    },
+    {
+      "prompt": "What is deep learning?",
+      "model": "llama3.2"
+    },
+    {
+      "prompt": "Describe neural networks",
+      "model": "llama3.2"
+    },
+    {
+      "prompt": "What is cloud computing?",
+      "model": "phi3"
+    },
+    {
+      "prompt": "Explain blockchain technology",
+      "model": "phi3"
+    },
+    {
+      "prompt": "What is quantum computing?",
+      "model": "phi3"
+    },
+    {
+      "prompt": "Write a haiku about technology",
+      "model": "mistral"
+    },
+    {
+      "prompt": "Explain edge computing",
+      "model": "mistral"
+    },
+    {
+      "prompt": "What is IoT?",
+      "model": "mistral"
+    }
+  ]
+}
